@@ -1,5 +1,5 @@
 #+build linux
-package xdg
+package wp
 @(private)
 cursor_shape_v1_types := []^interface {
 	nil,
